@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="WaveTable" load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/wave_table.gd" id="1_script"]
+[ext_resource type="Resource" path="res://resources/enemies/crawler.tres" id="2_crawler"]
+[ext_resource type="Resource" path="res://resources/enemies/runner.tres" id="3_runner"]
+[ext_resource type="Resource" path="res://resources/enemies/brute.tres" id="4_brute"]
+[ext_resource type="Resource" path="res://resources/enemies/guard.tres" id="5_guard"]
+[ext_resource type="Resource" path="res://resources/enemies/boss.tres" id="6_boss"]
+
+[resource]
+script = ExtResource("1_script")
+enemies = [ExtResource("2_crawler"), ExtResource("3_runner"), ExtResource("4_brute"), ExtResource("5_guard")]
+boss = ExtResource("6_boss")
+base_budget = 8
+budget_per_wave = 5
+wave_duration = 20.0
+spawn_interval = 0.9
+boss_wave_every = 6
+hp_per_wave = 0.18
+damage_per_wave = 0.1
+max_alive = 60
+spawn_radius_min = 240.0
+spawn_radius_max = 330.0
+rest_heal_percent = 0.15
+cycle_multiplier_step = 0.15

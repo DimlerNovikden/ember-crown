@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemy_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"boss"
+display_name = "Король пепла"
+max_hp = 480.0
+damage = 18.0
+speed = 60.0
+radius = 30.0
+xp = 220
+gold = 120
+cost = 0
+unlock_wave = 6
+contact_cooldown = 1.0
+is_boss = true
+color = Color(0.86, 0.22, 0.24, 1)

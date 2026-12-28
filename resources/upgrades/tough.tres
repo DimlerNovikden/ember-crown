@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"tough"
+title = "Крепкая плоть"
+description = "+20 к максимальному здоровью и лечение на 20."
+kind = 0
+stat = &"max_hp"
+value = 20.0
+price = 12
+color = Color(0.86, 0.35, 0.35, 1)

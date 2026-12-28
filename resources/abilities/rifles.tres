@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ability_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"rifles"
+display_name = "Винтовки"
+description = "Прицельный выстрел вперёд. Дальше и больнее пистолетов."
+damage = 24.0
+cooldown = 1.25
+projectile_speed = 820.0
+range = 560.0
+radius = 0.0
+count = 1
+lifetime = 0.0
+color = Color(1, 0.48, 0.33, 1)
+max_level = 5

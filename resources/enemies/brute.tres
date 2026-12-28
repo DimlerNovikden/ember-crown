@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemy_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"brute"
+display_name = "Тлеющий голем"
+max_hp = 64.0
+damage = 14.0
+speed = 46.0
+radius = 18.0
+xp = 32
+gold = 5
+cost = 4
+unlock_wave = 3
+contact_cooldown = 0.9
+is_boss = false
+color = Color(0.55, 0.3, 0.24, 1)

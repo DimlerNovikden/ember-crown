@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UpgradeCatalog" load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_catalog.gd" id="1_script"]
+[ext_resource type="Resource" path="res://resources/upgrades/tough.tres" id="2_tough"]
+[ext_resource type="Resource" path="res://resources/upgrades/swift.tres" id="3_swift"]
+[ext_resource type="Resource" path="res://resources/upgrades/fury.tres" id="4_fury"]
+[ext_resource type="Resource" path="res://resources/upgrades/magnet.tres" id="5_magnet"]
+
+[resource]
+script = ExtResource("1_script")
+passives = [ExtResource("2_tough"), ExtResource("3_swift"), ExtResource("4_fury"), ExtResource("5_magnet")]
+base_price = 10
+price_per_wave = 2
+ability_price_bonus = 4

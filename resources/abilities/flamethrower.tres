@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ability_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"flamethrower"
+display_name = "Огнемёты"
+description = "Огненное кольцо вокруг героя, периодически жжёт врагов."
+damage = 5.0
+cooldown = 0.35
+projectile_speed = 0.0
+range = 0.0
+radius = 96.0
+count = 1
+lifetime = 0.0
+color = Color(1, 0.42, 0.2, 1)
+max_level = 5

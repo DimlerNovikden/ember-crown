@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"swift"
+title = "Быстрые ноги"
+description = "+8% к скорости передвижения."
+kind = 0
+stat = &"speed"
+value = 0.08
+price = 12
+color = Color(0.45, 0.8, 0.9, 1)

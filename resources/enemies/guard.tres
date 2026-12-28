@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemy_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"guard"
+display_name = "Падший страж"
+max_hp = 44.0
+damage = 11.0
+speed = 78.0
+radius = 15.0
+xp = 26
+gold = 4
+cost = 3
+unlock_wave = 4
+contact_cooldown = 0.8
+is_boss = false
+color = Color(0.48, 0.36, 0.68, 1)

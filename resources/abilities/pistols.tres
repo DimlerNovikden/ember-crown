@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ability_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"pistols"
+display_name = "Пистолеты"
+description = "Стреляют в случайных врагов в радиусе. Улучшения: +ствол, +радиус."
+damage = 9.0
+cooldown = 0.7
+projectile_speed = 460.0
+range = 300.0
+radius = 230.0
+count = 1
+lifetime = 0.0
+color = Color(1, 0.82, 0.4, 1)
+max_level = 5

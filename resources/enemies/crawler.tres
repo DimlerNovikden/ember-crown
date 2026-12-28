@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemy_data.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"crawler"
+display_name = "Пепельный ползун"
+max_hp = 18.0
+damage = 6.0
+speed = 66.0
+radius = 11.0
+xp = 14
+gold = 2
+cost = 1
+unlock_wave = 1
+contact_cooldown = 0.7
+is_boss = false
+color = Color(0.62, 0.52, 0.46, 1)

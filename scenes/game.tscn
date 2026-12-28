@@ -1,0 +1,33 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/game.gd" id="1_game"]
+[ext_resource type="Script" path="res://scripts/arena.gd" id="2_arena"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="3_player"]
+[ext_resource type="Script" path="res://scripts/wave_manager.gd" id="4_wave"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/enemy.tscn" id="5_enemy"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/boss.tscn" id="6_boss"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="7_hud"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_game")
+
+[node name="Arena" type="Node2D" parent="."]
+script = ExtResource("2_arena")
+
+[node name="EnemyContainer" type="Node2D" parent="." groups=["enemy_container"]]
+
+[node name="PickupContainer" type="Node2D" parent="." groups=["pickup_container"]]
+
+[node name="ProjectileContainer" type="Node2D" parent="." groups=["projectile_container"]]
+
+[node name="EffectsContainer" type="Node2D" parent="." groups=["effects_container"]]
+
+[node name="Player" parent="." instance=ExtResource("3_player")]
+position = Vector2(360, 550)
+
+[node name="WaveManager" type="Node" parent="."]
+script = ExtResource("4_wave")
+enemy_scene = ExtResource("5_enemy")
+boss_scene = ExtResource("6_boss")
+
+[node name="HUD" parent="." instance=ExtResource("7_hud")]
